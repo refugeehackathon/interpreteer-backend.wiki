@@ -4,28 +4,21 @@ This page contains a write up of our investigation towards using Sahana Eden
 
 ### Questions and Answers:
 
-Q: Wie können wir Eden in unserer App nutzen?
-
-A: 
+**Wie können wir Eden in unserer App nutzen? **
 * Unser Backend wegwerfen und auf Eden als Backend umsteigen
 * Unser Backend behalten und von dort aus auf Eden Funktionalität zugreifen
 
-Q: Welche Vorteile brächte uns die Nutzung von Eden als Backend?
-
-A: 
+**Welche Vorteile brächte uns die Nutzung von Eden als Backend?**
 * Umfangreiches Messaging Modul
 * eingebaute Nutzerverwaltung (verschiedene Nutzergruppen)
 * evtl. leichtere Integrierbarkeit mit anderen Projekten
 
-Q: Was ist notwendig um unser Backend durch Eden zu ersetzen?
-
-A:
+**Was ist notwendig um unser Backend durch Eden zu ersetzen?**
 * Abbildung unserer Modelle nach Eden (sollte eigentlich schon da sein)
 * Frontend auf REST API von Eden umstellen
 
-Q: Wie gestalten wir unsere Demo für Montag?
-
-A: Frontend tweaken und nichts umstellen.
+**Wie gestalten wir unsere Demo für Montag?**
+* Frontend tweaken und nichts umstellen.
 
 ### Potentially useful features for us ([see here](http://sahanafoundation.org/products/eden/)):
 * Organization Registry
