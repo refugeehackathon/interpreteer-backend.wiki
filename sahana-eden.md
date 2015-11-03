@@ -37,12 +37,13 @@ UNFORMATTED INFO FOLLOWS...
 "Web Services in Sahana Eden are implemented as a RESTful API"
 data delivered in S3XML or JSON
 
-Custom modules
+### Custom modules
 https://flossmanuals.net/sahana-eden/building-a-new-application/
 
 
 
-Questions and Answers:
+### Questions and Answers:
+
     Q: Wie können wir Eden in unserer App nutzen?
     A: 
 
