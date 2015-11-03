@@ -15,36 +15,25 @@ Resources from the [Eden documentation](https://flossmanuals.net/sahana-eden/):
 UNFORMATTED INFO FOLLOWS...
 
 
-Deployment questions
+### Deployment questions
+* Is it going to be accessible to the public? Is ALL of the data accessible?
+* How many users will be accessing the system at once?
+* Will it be used only internally within a single organization or across multiple 
+* Will there be different types of users? What different data will they be able to access and modify?
+* Will new users need to be approved? By who? 
+* What languages will your users need to access Sahana Eden in? 
+* Will users need training to effectively use Sahana Eden?
+* What support will your users need? How will this support be provided?
 
-    Is it going to be accessible to the public? Is ALL of the data accessible?
-
-    How many users will be accessing the system at once?
-
-    Will it be used only internally within a single organization or across multiple organisations?
-
-    Will there be different types of users? What different data will they be able to access and modify?
-
-    Will new users need to be approved? By who? 
-
-    What languages will your users need to access Sahana Eden in? 
-
-    Will users need training to effectively use Sahana Eden?
-
-    What support will your users need? How will this support be provided?
-
+### Potentially useful features for us ([see here](http://sahanafoundation.org/products/eden/)):
+* Organization Registry
+* Project Tracking
+* Human Resources
+* Mapping
+* Messaging
 
 
-interessante Features (infos hier: http://sahanafoundation.org/products/eden/):
-    Organization Registry
-    Project Tracking
-    Human Resources
-    Mapping
-    Messaging
-
-
-API
-https://flossmanuals.net/sahana-eden/web-sevices/ 
+### [API](https://flossmanuals.net/sahana-eden/web-sevices/)
 "Web Services in Sahana Eden are implemented as a RESTful API"
 data delivered in S3XML or JSON
 
