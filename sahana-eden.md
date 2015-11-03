@@ -39,7 +39,7 @@ This page contains a write up of our investigation towards using Sahana Eden
 | Database | MySQL, PostgreSQL, or SQLite | MySQL, PostgreSQL, and SQLite are supported. Other databases should be usable without major additional work since Web2Py supplies many connectors. |
 | Operating System | Linux (Debian recommended) | Windows and Mac OS X are possible, but only recommended for single-user environments. |
 
-### Deployment questions
+### [Deployment questions](https://flossmanuals.net/sahana-eden/project-planning/)
 * Is it going to be accessible to the public? Is ALL of the data accessible?
 * How many users will be accessing the system at once?
 * Will it be used only internally within a single organization or across multiple 
@@ -54,6 +54,5 @@ This page contains a write up of our investigation towards using Sahana Eden
 * "Web Services in Sahana Eden are implemented as a RESTful API"
 * data delivered in S3XML or JSON
 
-### Custom modules
-https://flossmanuals.net/sahana-eden/building-a-new-application/
+### [Custom modules](https://flossmanuals.net/sahana-eden/building-a-new-application/)
 
