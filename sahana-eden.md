@@ -1,45 +1,6 @@
 This page contains a write up of our investigation towards using Sahana Eden
 
-Resources from the [Eden documentation](https://flossmanuals.net/sahana-eden/):
-
-[Technical Overview](https://flossmanuals.net/sahana-eden/technical-overview/):
-
-| Component | Technology | Notes |
-| ------------- | ------------- | ------------- | 
-| Web Server | Apache | Other web servers can also be used, such as Cherokee. |
-| Web Application Framework | Web2Py |  |
-| Programming Language | Python & Java Script |  |
-| Database | MySQL, PostgreSQL, or SQLite | MySQL, PostgreSQL, and SQLite are supported. Other databases should be usable without major additional work since Web2Py supplies many connectors. |
-| Operating System | Linux (Debian recommended) | Windows and Mac OS X are possible, but only recommended for single-user environments. |
-
-UNFORMATTED INFO FOLLOWS...
-
-
-### Deployment questions
-* Is it going to be accessible to the public? Is ALL of the data accessible?
-* How many users will be accessing the system at once?
-* Will it be used only internally within a single organization or across multiple 
-* Will there be different types of users? What different data will they be able to access and modify?
-* Will new users need to be approved? By who? 
-* What languages will your users need to access Sahana Eden in? 
-* Will users need training to effectively use Sahana Eden?
-* What support will your users need? How will this support be provided?
-
-### Potentially useful features for us ([see here](http://sahanafoundation.org/products/eden/)):
-* Organization Registry
-* Project Tracking
-* Human Resources
-* Mapping
-* Messaging
-
-
-### [API](https://flossmanuals.net/sahana-eden/web-sevices/)
-"Web Services in Sahana Eden are implemented as a RESTful API"
-data delivered in S3XML or JSON
-
-### Custom modules
-https://flossmanuals.net/sahana-eden/building-a-new-application/
-
+## Switching to Eden?
 
 ### Questions and Answers:
 
@@ -65,3 +26,41 @@ A:
 Q: Wie gestalten wir unsere Demo für Montag?
 
 A: Frontend tweaken und nichts umstellen.
+
+### Potentially useful features for us ([see here](http://sahanafoundation.org/products/eden/)):
+* Organization Registry
+* Project Tracking
+* Human Resources
+* Mapping
+* Messaging
+
+## Resources from the [Eden documentation](https://flossmanuals.net/sahana-eden/):
+
+### [Technical Overview](https://flossmanuals.net/sahana-eden/technical-overview/):
+
+| Component | Technology | Notes |
+| ------------- | ------------- | ------------- | 
+| Web Server | Apache | Other web servers can also be used, such as Cherokee. |
+| Web Application Framework | Web2Py |  |
+| Programming Language | Python & Java Script |  |
+| Database | MySQL, PostgreSQL, or SQLite | MySQL, PostgreSQL, and SQLite are supported. Other databases should be usable without major additional work since Web2Py supplies many connectors. |
+| Operating System | Linux (Debian recommended) | Windows and Mac OS X are possible, but only recommended for single-user environments. |
+
+### Deployment questions
+* Is it going to be accessible to the public? Is ALL of the data accessible?
+* How many users will be accessing the system at once?
+* Will it be used only internally within a single organization or across multiple 
+* Will there be different types of users? What different data will they be able to access and modify?
+* Will new users need to be approved? By who? 
+* What languages will your users need to access Sahana Eden in? 
+* Will users need training to effectively use Sahana Eden?
+* What support will your users need? How will this support be provided?
+
+
+### [API](https://flossmanuals.net/sahana-eden/web-sevices/)
+"Web Services in Sahana Eden are implemented as a RESTful API"
+data delivered in S3XML or JSON
+
+### Custom modules
+https://flossmanuals.net/sahana-eden/building-a-new-application/
+
