@@ -14,16 +14,6 @@ Resources from the [Eden documentation](https://flossmanuals.net/sahana-eden/):
 
 UNFORMATTED INFO FOLLOWS...
 
-Application 	Sahana Eden 	
-Web Application Framework 	Web2Py 	
-Programming Language 	Python & Java Script 	
-Database 	MySQL, PostgreSQL, or SQLite 	
-
-MySQL, PostgreSQL, and SQLite are supported.
-
-Other databases should be usable without major additional work since Web2Py supplies many connectors.
-Operating System 	Linux (Debian recommended) 	Windows and Mac OS X are possible, but only recommended for single-user environments.
-
 
 Deployment questions
 
