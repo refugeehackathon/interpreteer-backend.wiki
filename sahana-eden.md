@@ -1,14 +1,28 @@
 This page contains a write up of our investigation towards using Sahana Eden
 
-Technical Overview:
-https://flossmanuals.net/sahana-eden/techni
-Web ServerApacheOther web servers can also be used, such as Cherokee.ApplicationSahana Eden
-Web Application FrameworkWeb2Py
-Programming LanguagePython & Java Script
-DatabaseMySQL, PostgreSQL, or SQLite
+Resources from the [Eden documentation](https://flossmanuals.net/sahana-eden/):
+
+[Technical Overview](https://flossmanuals.net/sahana-eden/technical-overview/):
+
+| Component | Technology | Notes |
+| ------------- | ------------- | ------------- | 
+| Web Server | Apache | Other web servers can also be used, such as Cherokee. |
+| Web Application Framework | Web2Py |  |
+| Programming Language | Python & Java Script |  |
+| Database | MySQL, PostgreSQL, or SQLite | MySQL, PostgreSQL, and SQLite are supported. Other databases should be usable without major additional work since Web2Py supplies many connectors. |
+| Operating System | Linux (Debian recommended) | Windows and Mac OS X are possible, but only recommended for single-user environments. |
+
+UNFORMATTED INFO FOLLOWS...
+
+Application 	Sahana Eden 	
+Web Application Framework 	Web2Py 	
+Programming Language 	Python & Java Script 	
+Database 	MySQL, PostgreSQL, or SQLite 	
+
 MySQL, PostgreSQL, and SQLite are supported.
+
 Other databases should be usable without major additional work since Web2Py supplies many connectors.
-Operating SystemLinux (Debian recommended)Windows and Mac OS X are possible, but only recommended for single-user environments.cal-overview/
+Operating System 	Linux (Debian recommended) 	Windows and Mac OS X are possible, but only recommended for single-user environments.
 
 
 Deployment questions
