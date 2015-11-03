@@ -51,8 +51,8 @@ This page contains a write up of our investigation towards using Sahana Eden
 
 
 ### [API](https://flossmanuals.net/sahana-eden/web-sevices/)
-"Web Services in Sahana Eden are implemented as a RESTful API"
-data delivered in S3XML or JSON
+* "Web Services in Sahana Eden are implemented as a RESTful API"
+* data delivered in S3XML or JSON
 
 ### Custom modules
 https://flossmanuals.net/sahana-eden/building-a-new-application/
