@@ -27,7 +27,7 @@ This page contains a write up of our investigation towards using Sahana Eden
 * Mapping
 * Messaging
 
-## Resources from the [Eden documentation](https://flossmanuals.net/sahana-eden/):
+## Resources from [Eden docs](https://flossmanuals.net/sahana-eden/):
 
 ### [Technical Overview](https://flossmanuals.net/sahana-eden/technical-overview/):
 
