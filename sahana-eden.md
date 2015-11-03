@@ -44,32 +44,21 @@ https://flossmanuals.net/sahana-eden/building-a-new-application/
 
 ### Questions and Answers:
 
-    Q: Wie können wir Eden in unserer App nutzen?
-    A: 
+Q: Wie können wir Eden in unserer App nutzen?
+A: 
+* Unser Backend wegwerfen und auf Eden als Backend umsteigen
+* Unser Backend behalten und von dort aus auf Eden Funktionalität zugreifen
 
-    Unser Backend wegwerfen und auf Eden als Backend umsteigen
+Q: Welche Vorteile brächte uns die Nutzung von Eden als Backend?
+A: 
+* Umfangreiches Messaging Modul
+* eingebaute Nutzerverwaltung (verschiedene Nutzergruppen)
+* evtl. leichtere Integrierbarkeit mit anderen Projekten
 
-    Unser Backend behalten und von dort aus auf Eden Funktionalität zugreifen
+Q: Was ist notwendig um unser Backend durch Eden zu ersetzen?
+A:
+* Abbildung unserer Modelle nach Eden (sollte eigentlich schon da sein)
+* Frontend auf REST API von Eden umstellen
 
-    
-    Q: Welche Vorteile brächte uns die Nutzung von Eden als Backend?
-    A: 
-
-    Umfangreiches Messaging Modul
-
-    eingebaute Nutzerverwaltung (verschiedene Nutzergruppen)
-
-    Evtl leichtere Integrierbarkeit mit anderen Projekten
-
-    
-    Q: Was ist notwendig um unser Backend durch Eden zu ersetzen?
-    A:
-
-    Abbildung unserer Modelle nach Eden (sollte eigentlich schon da sein)
-
-    Frontend auf REST API von Eden umstellen
-
-
-    Q: Wie gestalten wir unsere Demo für Montag?
-
-    A: Frontend tweaken und nichts umstellen.
+Q: Wie gestalten wir unsere Demo für Montag?
+A: Frontend tweaken und nichts umstellen.
