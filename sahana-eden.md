@@ -2,7 +2,7 @@ This page contains a write up of our investigation towards using Sahana Eden
 
 ## Switching to Eden?
 
-### Questions and Answers:
+### Questions and Answers
 
 **Wie können wir Eden in unserer App nutzen?**
 * Unser Backend wegwerfen und auf Eden als Backend umsteigen
@@ -20,16 +20,16 @@ This page contains a write up of our investigation towards using Sahana Eden
 **Wie gestalten wir unsere Demo für Montag?**
 * Frontend tweaken und nichts umstellen.
 
-### Potentially useful features for us ([see here](http://sahanafoundation.org/products/eden/)):
+### Potentially useful features for us ([see here](http://sahanafoundation.org/products/eden/))
 * Organization Registry
 * Project Tracking
 * Human Resources
 * Mapping
 * Messaging
 
-## Resources from [Eden docs](https://flossmanuals.net/sahana-eden/):
+## Resources from [Eden docs](https://flossmanuals.net/sahana-eden/)
 
-### [Technical Overview](https://flossmanuals.net/sahana-eden/technical-overview/):
+### [Technical Overview](https://flossmanuals.net/sahana-eden/technical-overview/)
 
 | Component | Technology | Notes |
 | ------------- | ------------- | ------------- | 
