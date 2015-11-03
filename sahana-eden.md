@@ -4,7 +4,7 @@ This page contains a write up of our investigation towards using Sahana Eden
 
 ### Questions and Answers:
 
-**Wie können wir Eden in unserer App nutzen? **
+**Wie können wir Eden in unserer App nutzen?**
 * Unser Backend wegwerfen und auf Eden als Backend umsteigen
 * Unser Backend behalten und von dort aus auf Eden Funktionalität zugreifen
 
