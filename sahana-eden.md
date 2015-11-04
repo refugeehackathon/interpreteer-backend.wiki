@@ -20,6 +20,19 @@ This page contains a write up of our investigation towards using Sahana Eden
 **Wie gestalten wir unsere Demo für Montag?**
 * Frontend tweaken und nichts umstellen.
 
+**Bietet Eden uns ein gutes Frontend?**
+* Eden bietet ein Frontend. Es ist aber mehr auf Funktionalität als auf Nutzerfreundlichkeit ausgelegt. Als vom Smartphone zu bedienende Webapp taugt es unserer Auffassung nach nicht.
+
+**Wollen wir wirklich Web2Py verwenden?**
+* Keiner von uns hat jemals Web2Py benutzt. Wir können auch nicht einschätzen, wie 'modern' es ist. Auf den ersten Blick wirkt es nicht unbedingt veraltet.
+* Wir glauben das Einarbeiten in Web2Py ist einfacher als das Nachimplementieren der von Eden gebotenen Funktionen.
+* Es wäre allerdings sinnvoll zu untersuchen welche vorgefertigten Module es für Django z.B. für Messaging etc. gibt
+
+**Eden's Lizenz?**
+* Eden steht unter der MIT license und unterliegt somit keinerlei Einschränkungen. Wir können es frei verwenden, ohne irgendwelche Verpflichtungen einzugehen. 
+* Irgendwo hatte ich glaube ich gelesen, dass die Entwickler um credit bitten, wenn man Eden verwendet. Das können sie gerne haben, ich denke eher wir würden sogar damit werben dass wir darauf basieren (-> Kompatibilität)
+
+
 ### Potentially useful features for us ([see here](http://sahanafoundation.org/products/eden/))
 * Organization Registry
 * Project Tracking
